@@ -1,5 +1,6 @@
 import { getImageUrl } from '../helpers/ImageFetcher';
 import type { Starship, StarshipUi } from '../types/starship.type';
+import starshipImgStub from '../assets/star-wars-ships.jpg';
 
 class StarshipsService {
   starships = new Map<string, StarshipUi>();
@@ -35,7 +36,7 @@ class StarshipsService {
     for (let i = 0; i < starships.length; i++) {
       const starship = starships[i];
       let pictureUrl = pictureUrls[i];
-      pictureUrl = pictureUrl ? pictureUrl : '../../star-wars-ships.jpg';
+      pictureUrl = pictureUrl ? pictureUrl : starshipImgStub;
       if (starship.name === 'Executor') {
         pictureUrl = 'https://upload.wikimedia.org/wikipedia/en/d/d9/ImperialstarDestroyer480ppx.png';
       }
