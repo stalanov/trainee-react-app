@@ -9,4 +9,5 @@
   height: 100%;
   padding: 15px 0px;
   min-height: 645px;
+  flex: 1;
 }

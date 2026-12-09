@@ -39,3 +39,8 @@
   color: #ffe81f;
   border-color: #ffff7f;
 }
+
+.pagination-next,
+.pagination-previous {
+  background-color: transparent;
+}

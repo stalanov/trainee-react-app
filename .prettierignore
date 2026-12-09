@@ -1,22 +1,4 @@
-*.html
-*.ttf
-*.png
-*.woff
-*.woff2
-*.txt
-*.svg
-*.ico
-*.eot
-*.snap
-.gitkeep
-.gitignore
-.browserslist
-.Jenkinsfile
-.editorconfig
-*.xml
-coverage/
-dist/
-.idea/
-node_modules/
-.prettierignore
-package-lock.json
+# Ignore artifacts:
+build
+coverage
+dest
